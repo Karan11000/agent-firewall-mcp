@@ -1,0 +1,37 @@
+{
+  "name": "@agentfirewall/mcp",
+  "version": "0.1.0",
+  "description": "MCP server that proxies AI coding agent tool calls through Agent Firewall — blocks destructive actions (DROP TABLE, rm -rf, force-push) before execution and routes ambiguous calls to Telegram for human approve/deny.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "agentfirewall-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js",
+    "init": "node dist/init.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "pg": "^8.20.0"
+  },
+  "optionalDependencies": {
+    "mysql2": "^3.11.0",
+    "mssql": "^11.0.0",
+    "better-sqlite3": "^11.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/pg": "^8.20.0",
+    "typescript": "^5.6.0"
+  }
+}
